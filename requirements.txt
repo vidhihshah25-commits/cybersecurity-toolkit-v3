@@ -1,0 +1,20 @@
+# Forensics
+pycryptodome>=3.15.0
+pywin32>=305
+
+# Web
+requests>=2.31.0
+
+# Network
+psutil>=5.9.0
+scapy>=2.5.0
+
+# Crypto
+pycryptodome>=3.15.0
+
+# Monitoring
+psutil>=5.9.0
+watchdog>=3.0.0
+
+# Malware
+olefile>=0.46
